@@ -1,1 +1,1 @@
-Welcome to the tcc2017-ascension wiki!
+GDD anexado ao projeto, para informações completas do jogo.
